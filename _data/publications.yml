@@ -3,6 +3,12 @@
 # All fields except title are optional; entries without an image show a placeholder.
 main:
 
+  - title: "STAGE: Action-Grounded Spatiotemporal Memory for Spatial Reasoning in Frozen VLMs"
+    badge: Under Review
+    image: assets/img/pubs/stage.png
+    authors: <strong>Masoud Jafaripour</strong>, Mohamadali Tofigh, Osmar R. Zaiane
+    conference: Under review
+
   - title: "SAVeR: Spatially-Adaptive Visual Reasoning with Self-Reward in Multimodal LLMs"
     badge: Under Review
     image: assets/img/pubs/saver.png
