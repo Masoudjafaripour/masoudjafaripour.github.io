@@ -863,3 +863,10 @@ html { scroll-behavior: smooth; }
 /* Icons under the profile photo sit closer together. */
 .hero-side .social-icons a { margin-right: 0.35rem; }
 .hero-side .social-icons a:last-child { margin-right: 0; }
+
+/* Site font: Source Sans 3, a clean sans-serif, replacing the theme's Crimson Pro serif. */
+body {
+  font-family: 'Source Sans 3', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+}
+button, input, select, textarea { font-family: inherit; }

@@ -2,7 +2,7 @@
    only follow the system setting, so they are repeated here under the same selector
    to let the toggle button switch them. */
 :root[data-theme="dark"] {
-  --site-bg: #20212b;
+  --site-bg: #121316;
   --site-text: #eeeff0;
   --site-muted: #a8acb5;
   --site-faint: #8a8e98;
