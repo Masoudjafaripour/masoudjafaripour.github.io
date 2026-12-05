@@ -851,3 +851,7 @@ a.cite {
 
 /* Homepage width: a 960px column with 28px side padding, like a narrow single-column site. */
 .wrapper.hero-layout { width: auto; max-width: 960px; padding: 0 28px; box-sizing: border-box; }
+
+/* Menu jump links: smooth scroll, and stop each section below the fixed top menu. */
+html { scroll-behavior: smooth; }
+#about, #news, #publications { scroll-margin-top: 72px; }

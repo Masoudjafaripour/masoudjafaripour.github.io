@@ -3,7 +3,7 @@ layout: homepage
 hero: true
 ---
 
-<div class="hero" id="bio">
+<div class="hero" id="about">
   <div class="hero-text">
     <h1 class="hero-name">{{ site.title }}</h1>
     <p class="hero-position">{{ site.position }} at {{ site.affiliation }}</p>

@@ -55,6 +55,9 @@
     <nav class="site-nav" aria-label="Site">
       <div class="site-nav-inner">
         <a class="site-nav-link{% if page.url == '/' or page.url == '/index.html' %} active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+        <a class="site-nav-link" href="{{ '/#about' | relative_url }}">About</a>
+        <a class="site-nav-link" href="{{ '/#news' | relative_url }}">News</a>
+        <a class="site-nav-link" href="{{ '/#publications' | relative_url }}">Publications</a>
         <a class="site-nav-link{% if page.url contains '/blog' %} active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog</a>
       </div>
     </nav>
