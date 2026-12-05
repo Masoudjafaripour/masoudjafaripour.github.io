@@ -1,7 +1,7 @@
 # Newest first. Set milestone: true to highlight an item (new roles, defenses, awards).
 # text accepts inline HTML.
 - date: "Dec 26"
-  text: 'Our paper "JROD: Joint Replay On-Policy Distillation for Efficient Small Language-Action Models", from my internship at <i>EA</i>, is accepted to the <i>Workshop on Language-Action Workflows @ AAAI 2027</i>.'
+  text: 'Our paper "JROD: Joint Replay On-Policy Distillation for Efficient Small Language-Action Models", from my internship at <i>EA</i>, is accepted to the <a href="https://sites.google.com/view/orchestrating-human-ai-work/home">Workshop on Language-Action Workflows</a> @ <i>AAAI 2027</i>.'
 
 - date: "Dec 26"
   text: 'Our paper "STAGE: Action-Grounded Spatiotemporal Memory for Spatial Reasoning in Frozen VLMs" is accepted to the <a href="https://gsr-vlm.org/">GSRVLM Workshop</a> @ <i>AAAI 2027</i>.'
