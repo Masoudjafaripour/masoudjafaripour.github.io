@@ -854,4 +854,4 @@ a.cite {
 
 /* Menu jump links: smooth scroll, and stop each section below the fixed top menu. */
 html { scroll-behavior: smooth; }
-#about, #news, #publications { scroll-margin-top: 72px; }
+#about, #news, #publications, #selected-projects { scroll-margin-top: 72px; }
