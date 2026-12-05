@@ -112,13 +112,13 @@ header h1 {
   margin: 18px 0 12px;
 }
 
-header .social-icons {
+header .social-icons, .hero-side .social-icons {
   display: flex;
   justify-content: center;
   flex-wrap: nowrap;
 }
 
-header .social-icons a {
+header .social-icons a, .hero-side .social-icons a {
   width: 2.1rem;
   height: 2.1rem;
   line-height: 2.2rem;
@@ -126,7 +126,7 @@ header .social-icons a {
   color: var(--site-accent) !important;
 }
 
-header .social-icons a:hover {
+header .social-icons a:hover, .hero-side .social-icons a:hover {
   background-color: var(--site-accent) !important;
   color: #fff !important;
   transform: scale(1.15);
@@ -134,7 +134,7 @@ header .social-icons a:hover {
 
 /* Light/dark toggle, styled as one more social icon. It shows the moon in light
    mode and the sun in dark mode. */
-header .social-icons .theme-toggle {
+header .social-icons .theme-toggle, .hero-side .social-icons .theme-toggle {
   width: 2.1rem;
   height: 2.1rem;
   margin: 0 0 0 5px;
@@ -149,7 +149,7 @@ header .social-icons .theme-toggle {
   transition: all 0.2s ease;
 }
 
-header .social-icons .theme-toggle:hover {
+header .social-icons .theme-toggle:hover, .hero-side .social-icons .theme-toggle:hover {
   background-color: var(--site-accent) !important;
   color: #fff !important;
   transform: scale(1.15);
@@ -829,4 +829,22 @@ a.cite {
 
 .post-refs li:target {
   background: var(--site-accent-tint);
+}
+
+/* Homepage hero: name, bio and links on the left, round photo on the right.
+   The sidebar header is hidden on pages that set hero: true. */
+.hero-layout header { display: none; }
+.hero-layout section { float: none; width: auto; }
+.hero { display: flex; gap: 48px; align-items: flex-start; margin-bottom: 8px; }
+.hero-text { flex: 1; min-width: 0; }
+.hero-name { font-size: 2.6rem; line-height: 1.1; margin: 0 0 8px; text-align: left; }
+.hero-position { font-size: 1.25rem; opacity: 0.65; margin: 0 0 22px; }
+.hero-text p { margin: 0 0 14px; }
+.hero-side { display: flex; flex-direction: column; align-items: center; gap: 14px; flex-shrink: 0; }
+.hero-photo { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+@media screen and (max-width: 720px) {
+  .hero { flex-direction: column-reverse; align-items: center; }
+  .hero-photo { width: 160px; height: 160px; }
+  .wrapper.hero-layout { width: auto; padding: 0 18px; box-sizing: border-box; }
+  .hero-layout section { width: auto; padding-left: 0; padding-right: 0; }
 }

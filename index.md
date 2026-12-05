@@ -1,12 +1,33 @@
 ---
 layout: homepage
+hero: true
 ---
 
-<h2 id="bio">Bio</h2>
+<div class="hero" id="bio">
+  <div class="hero-text">
+    <h1 class="hero-name">{{ site.title }}</h1>
+    <p class="hero-position">{{ site.position }} at {{ site.affiliation }}</p>
 
-<p class="bio-text">
-I am an M.Sc. student in the Department of Computing Science at the <a href="https://www.ualberta.ca/">University of Alberta</a>, supervised by <a href="https://webdocs.cs.ualberta.ca/~zaiane/">Prof. Osmar Zaiane</a> and collaborating with <a href="https://drmatttaylor.net/">Prof. Matt Taylor</a>. My thesis is focused on empowering multimodal LLM agents with <b>spatial understanding</b> and <b>action prediction</b> by extending inference and context, in particular through test-time scaling and memory-augmented retrieval and token compression, respectively. In addition, I've worked a bit on studying and reviewing <a href="https://arxiv.org/abs/2610.19108">dataset-building and curation approaches</a> for fine-tuning VLMs for spatial reasoning, and also a bit on <a href="https://openreview.net/forum?id=M4rLudFbT2">feedback-based in-context learning for LLM agents</a>. I am also a Research Scientist Intern at <a href="https://www.ea.com/">Electronic Arts (EA)</a>, training small language models for long-horizon, multi-turn agentic tasks in real-time gameplay.
-</p>
+    <p>I'm an M.Sc. student in Computing Science at the <b>University of Alberta</b>, supervised by <a href="https://webdocs.cs.ualberta.ca/~zaiane/">Prof. Osmar Zaiane</a> and collaborating with <a href="https://drmatttaylor.net/">Prof. Matt Taylor</a>.</p>
+
+    <p>My research focuses on empowering multimodal LLM agents with <b>spatial understanding</b> and <b>action prediction</b> by extending inference and context, in particular through test-time scaling, memory-augmented retrieval and token compression.</p>
+
+    <p>I've also studied <a href="https://arxiv.org/abs/2610.19108">dataset-building and curation approaches</a> for fine-tuning VLMs for spatial reasoning, and <a href="https://openreview.net/forum?id=M4rLudFbT2">feedback-based in-context learning for LLM agents</a>.</p>
+
+    <p>I'm also a Research Scientist Intern at <b>Electronic Arts (EA)</b>, training small language models for long-horizon, multi-turn agentic tasks in real-time gameplay.</p>
+
+  </div>
+  <div class="hero-side">
+    <img class="hero-photo" src="{{ site.avatar | remove_first: './' | relative_url }}" alt="{{ site.title }}" />
+    <div class="social-icons">
+      <a href="{{ site.google_scholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" style="font-size:1.2rem"></i></a>
+      <a href="{{ site.github_link }}" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="{{ site.linkedin }}" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="{{ site.twitter }}" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+    </div>
+  </div>
+</div>
 
 <details class="more-about-me">
   <summary>More about me</summary>

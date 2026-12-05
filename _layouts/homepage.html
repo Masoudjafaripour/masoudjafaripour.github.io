@@ -58,7 +58,8 @@
         <a class="site-nav-link{% if page.url contains '/blog' %} active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog</a>
       </div>
     </nav>
-    <div class="wrapper">
+    <div class="wrapper{% if page.hero %} hero-layout{% endif %}">
+      {% unless page.hero %}
       <header>
         
         {% if site.avatar %}
@@ -121,6 +122,7 @@
         <br>
 
       </header>
+      {% endunless %}
       <section>
 
       {{ content }}
