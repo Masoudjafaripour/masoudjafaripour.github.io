@@ -4,7 +4,7 @@
   text: 'Our paper "JROD: Joint Replay On-Policy Distillation for Efficient Small Language-Action Models", from my internship at <i>EA</i>, is accepted to the <a href="https://sites.google.com/view/orchestrating-human-ai-work/home">Workshop on Language-Action Workflows</a> @ <i>AAAI 2027</i>.'
 
 - date: "Dec 26"
-  text: 'Our paper "STAGE: Action-Grounded Spatiotemporal Memory for Spatial Reasoning in Frozen VLMs" is accepted to the <a href="https://gsr-vlm.org/">GSRVLM Workshop</a> @ <i>AAAI 2027</i>.'
+  text: 'Our paper "STAGE: Action-Grounded Spatiotemporal Memory for Spatial Reasoning in Frozen VLMs" is accepted to the <a href="https://gsr-vlm.org/">GSRVLM Workshop</a> @ <i>AAAI 2027</i> (<b>Oral</b>).'
 
 - date: "Oct 26"
   text: Our preprint "Towards a Data-Centric Understanding of Spatial Reasoning in Multimodal Large Language Models" is on <a href="https://arxiv.org/abs/2610.19108">arXiv</a> and under review at <i>Artificial Intelligence Review</i>.
