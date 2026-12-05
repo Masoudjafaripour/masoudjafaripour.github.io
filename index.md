@@ -12,7 +12,7 @@ hero: true
 
     <p>My research focuses on empowering multimodal LLM agents with <b>spatial understanding</b> and <b>action prediction</b> by extending inference and context, in particular through test-time scaling, memory-augmented retrieval and token compression.</p>
 
-    <p>I've also studied <a href="https://arxiv.org/abs/2610.19108">dataset-building and curation approaches</a> for fine-tuning VLMs for spatial reasoning, and <a href="https://openreview.net/forum?id=M4rLudFbT2">feedback-based in-context learning for LLM agents</a>.</p>
+    <p>I've also studied <a href="https://arxiv.org/abs/2610.19108">dataset-building and curation approaches</a> for fine-tuning VLMs for spatial reasoning, and <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=b1sO5xgAAAAJ&amp;citation_for_view=b1sO5xgAAAAJ:2osOgNQ5qMEC">feedback-based in-context learning for LLM agents</a>.</p>
 
     <p>I'm also a Research Scientist Intern at <b>Electronic Arts (EA)</b>, training small language models for long-horizon, multi-turn agentic tasks in real-time gameplay.</p>
 
