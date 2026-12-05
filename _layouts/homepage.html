@@ -59,6 +59,9 @@
         <a class="site-nav-link" href="{{ '/#publications' | relative_url }}">Publications</a>
         <a class="site-nav-link" href="{{ '/#selected-projects' | relative_url }}">Projects</a>
         <a class="site-nav-link{% if page.url contains '/blog' %} active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog</a>
+        {% if site.auto_dark_mode %}
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+        {% endif %}
       </div>
     </nav>
     <div class="wrapper{% if page.hero %} hero-layout{% endif %}">
@@ -114,12 +117,6 @@
         <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
           <i class="fab fa-x-twitter"></i>
         </a>
-        {% endif %}
-
-        {% if site.auto_dark_mode %}
-        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-          <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
-        </button>
         {% endif %}
         </div>
         <br>

@@ -24,7 +24,6 @@ hero: true
       <a href="{{ site.github_link }}" aria-label="GitHub"><i class="fab fa-github"></i></a>
       <a href="{{ site.linkedin }}" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
       <a href="{{ site.twitter }}" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
     </div>
   </div>
 </div>

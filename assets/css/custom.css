@@ -855,3 +855,11 @@ a.cite {
 /* Menu jump links: smooth scroll, and stop each section below the fixed top menu. */
 html { scroll-behavior: smooth; }
 #about, #news, #publications, #selected-projects { scroll-margin-top: 72px; }
+
+/* Light/dark toggle in the top menu, after Blog. */
+.site-nav .theme-toggle { background: none; border: none; padding: 2px 4px; cursor: pointer; font-size: 17px; color: var(--site-text); }
+.site-nav .theme-toggle:hover { color: var(--site-accent); }
+
+/* Icons under the profile photo sit closer together. */
+.hero-side .social-icons a { margin-right: 0.35rem; }
+.hero-side .social-icons a:last-child { margin-right: 0; }
